@@ -1,0 +1,11 @@
+{
+  "agents": [
+    {
+      "name": "Architecture Advisor Agent",
+      "agent_id": "69a165ecab22a757873598e8",
+      "type": "single",
+      "has_kb": true,
+      "rag_id": "69a165bbf572c99c0ffb7976"
+    }
+  ]
+}

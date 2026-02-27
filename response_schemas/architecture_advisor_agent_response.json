@@ -1,0 +1,82 @@
+{
+  "agent_name": "Architecture Advisor Agent",
+  "agent_id": "69a165ecab22a757873598e8",
+  "description": "Analyzes user-described use cases and recommends optimal Lyzr Agent Studio configurations including orchestration pattern (single/manager-subagent/independent/hybrid), model selection per agent, knowledge base needs with document suggestions, and required tool connectors with specific actions. Uses RAG over Lyzr Studio skill documentation to ground all recommendations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "recommendation_type": "string",
+    "architecture_pattern": "string",
+    "pattern_reasoning": "string",
+    "agents_table": [
+      {
+        "name": "string",
+        "type": "string",
+        "role": "string",
+        "model": "string",
+        "provider": "string",
+        "temperature": "string",
+        "top_p": "string",
+        "model_reasoning": "string"
+      }
+    ],
+    "kb_recommendation": {
+      "needed": "string",
+      "documents_to_upload": "string",
+      "configuration_tips": "string",
+      "kb_vs_instructions": "string"
+    },
+    "tools_required": [
+      {
+        "tool_name": "string",
+        "actions": "string",
+        "configuration_notes": "string"
+      }
+    ],
+    "reasoning": {
+      "architecture_choice": "string",
+      "tradeoffs": "string",
+      "scalability": "string",
+      "cost_considerations": "string"
+    },
+    "summary": "string"
+  },
+  "example_response": {
+    "recommendation_type": "Type of recommendation: architecture_recommendation, follow_up, clarification",
+    "architecture_pattern": "Recommended pattern: Single Agent, Manager-Subagent, Multiple Independent, or Hybrid",
+    "pattern_reasoning": "Why this pattern was recommended",
+    "agents_table": [
+      {
+        "name": "sample string",
+        "type": "sample string",
+        "role": "sample string",
+        "model": "sample string",
+        "provider": "sample string",
+        "temperature": "sample string",
+        "top_p": "sample string",
+        "model_reasoning": "sample string"
+      }
+    ],
+    "kb_recommendation": {
+      "needed": "Yes or No",
+      "documents_to_upload": "What documents to upload",
+      "configuration_tips": "KB configuration recommendations",
+      "kb_vs_instructions": "Guidance on when to use KB vs agent instructions"
+    },
+    "tools_required": [
+      {
+        "tool_name": "sample string",
+        "actions": "sample string",
+        "configuration_notes": "sample string"
+      }
+    ],
+    "reasoning": {
+      "architecture_choice": "sample string",
+      "tradeoffs": "sample string",
+      "scalability": "sample string",
+      "cost_considerations": "sample string"
+    },
+    "summary": "Brief summary of the recommendation"
+  }
+}
